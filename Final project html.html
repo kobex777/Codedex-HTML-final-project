@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Papadopoulos Pizzeria</title>
+    <style>
+        body{background-color: darksalmon}
+        header{background-color:orange;}
+        main{background-color: aquamarine;}
+        footer{background-color: darkmagenta;}
+        .centered-header{
+            margin: 50px auto;        /* top/bottom spacing + horizontal centering */
+            width: 70%;               /* width of the section */
+            padding: 20px;            /* internal padding */
+            background-color: wheat ;  /* section's background */
+            box-shadow: 0 0 40px rgba(0,0,0,0.1); /* optional shadow */
+            border-radius: 15px;
+        }
+        .centered-section{
+            margin: 50px auto;        /* top/bottom spacing + horizontal centering */
+            width: 80%;               /* width of the section */
+            padding: 20px;            /* internal padding */
+            background-color: darkseagreen;  /* section's background */
+            box-shadow: 0 0 10px rgba(0,0,0,0.1); /* optional shadow */
+            border-radius: 15px;
+
+        }
+    </style>
+</head>
+<body>
+<header>
+    <section class="centered-header">
+    <h1>Papadopoulos Pizzeria</h1>
+    <nav>
+        <ul>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#order-form">Order Form</a></li>
+        </ul>
+    </nav>
+    </section>
+</header>
+<main>
+    <section id="menu" class="centered-section"> <!--MENU SECTION-->
+        <h2>Menu</h2>
+        <article> <!--Pizza-->
+            <img
+                    src="https://jimcooksfoodgood.com/wp-content/uploads/2022/12/NEw-ENgland-Greek-pizza-scaled.jpg"
+                    alt="Papadopoulos Greek Pizza"
+                    width="300"
+            >
+            <h3>Papadopoulos's Greek Pizza</h3>
+            <p>Papadopoulos's special recipe brought from Greece. Item no: 1 <i>$10</i> </p>
+        </article><br><hr>
+        <article>
+            <img
+                    src="https://media.post.rvohealth.io/wp-content/uploads/2021/10/fruit-berries-yogurt-732x549-thumbnail-732x549.jpg"
+                    alt="Papadopoulos Special Greek Yogurt"
+                    width="300"
+            >
+            <h3>Papadopoulos's Special Greek Yogurt</h3>
+            <p>Papadopoulos's special greek yogurt with blueberries and strawberries. Item no: 2 <i>$5</i> </p>
+        </article><br><hr>
+        <article>
+            <img
+                    src="https://www.seriouseats.com/thmb/65_bEpBqz5zfvNwY2yNZx1wbsfE=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/SEA-Julia-Estrada-chicken-souvlaki-with-tzatziki-sauce-and-greek-salad-recipe-Hero-e54a0d9d16264a3da319096f3c943a00.jpg"
+                    alt="Chicken Souvlaki"
+                    width="300"
+            >
+            <h3>Papadopoulos's grandmother Chicken Souvlaki</h3>
+            <p>Papadopoulos's grandmother recipe of the iconic Chicken Souvlaki. Item no: 3 <i>4$</i> </p>
+        </article><br><hr>
+    </section>
+    <section id="order-form" class="centered-section"> <!--PLACE-YOUR-ORDER-->
+        <h2>Place your order</h2>
+        <form action="" method="">
+            <label>Number of item: <input type="number" required min="0" max="3"></label><br><br>
+            <b>Add on's:</b>
+            <label>Extra sauce<input type="checkbox"></label>
+            <label>Less salt<input type="checkbox"></label>
+            <label>More fries<input type="checkbox"></label><br><br>
+            <label for="textarea"><b>Extra comments</b></label><br>
+            <textarea id="textarea" placeholder="Comments here" rows="5" cols="50"></textarea><br><br>
+            <label>Submit: <input type="submit" value="Go To Checkout"></label>
+
+        </form>
+    </section>
+</main>
+<footer>
+    <p>Made with love by kobex777</p>
+</footer>
+</body>
+</html>
